@@ -1,0 +1,77 @@
+[
+  {
+    "question": "What was the revenue growth year over year?",
+    "expected_doc": "acme_annual_report_2024.pdf",
+    "expected_pages": [1]
+  },
+  {
+    "question": "How much did operating expenses increase?",
+    "expected_doc": "acme_annual_report_2024.pdf",
+    "expected_pages": [1]
+  },
+  {
+    "question": "What was the net income and profit margin?",
+    "expected_doc": "acme_annual_report_2024.pdf",
+    "expected_pages": [1]
+  },
+  {
+    "question": "What dividend per share did the board declare?",
+    "expected_doc": "acme_annual_report_2024.pdf",
+    "expected_pages": [1]
+  },
+  {
+    "question": "What drove the revenue growth?",
+    "expected_doc": "acme_annual_report_2024.pdf",
+    "expected_pages": [1]
+  },
+  {
+    "question": "What are the total assets of the company?",
+    "expected_doc": "acme_annual_report_2024.pdf",
+    "expected_pages": [2]
+  },
+  {
+    "question": "How much cash and equivalents did the company hold?",
+    "expected_doc": "acme_annual_report_2024.pdf",
+    "expected_pages": [2]
+  },
+  {
+    "question": "What is the long-term debt amount and interest rate?",
+    "expected_doc": "acme_annual_report_2024.pdf",
+    "expected_pages": [2]
+  },
+  {
+    "question": "When do the senior notes mature?",
+    "expected_doc": "acme_annual_report_2024.pdf",
+    "expected_pages": [2]
+  },
+  {
+    "question": "What is the revenue breakdown by segment?",
+    "expected_doc": "acme_annual_report_2024.pdf",
+    "expected_pages": [2]
+  },
+  {
+    "question": "What percentage of revenue comes from cloud?",
+    "expected_doc": "acme_annual_report_2024.pdf",
+    "expected_pages": [2]
+  },
+  {
+    "question": "What are the key risk factors mentioned?",
+    "expected_doc": "acme_annual_report_2024.pdf",
+    "expected_pages": [3]
+  },
+  {
+    "question": "How much foreign currency exposure does the company hedge?",
+    "expected_doc": "acme_annual_report_2024.pdf",
+    "expected_pages": [3]
+  },
+  {
+    "question": "Does the company face supply chain risks?",
+    "expected_doc": "acme_annual_report_2024.pdf",
+    "expected_pages": [3]
+  },
+  {
+    "question": "What competitive pressure does the company mention?",
+    "expected_doc": "acme_annual_report_2024.pdf",
+    "expected_pages": [3]
+  }
+]
